@@ -1,0 +1,11 @@
+{
+    "name": "AquraIQ Token",
+    "symbol": "AQC",
+    "description": "The official token of AquraIQ for blockchain integration, sustainability projects, and marketplace rewards.",
+    "image": "https://enabling-ape.10web.cloud/wp-content/uploads/2025/09/Logo-1.png",
+    "attributes": [
+        { "trait_type": "Project", "value": "AquraIQ" },
+        { "trait_type": "Purpose", "value": "AI x Water Sustainability" },
+        { "trait_type": "Network", "value": "Solana Devnet" }
+    ]
+}
